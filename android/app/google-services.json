@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "538030075261",
+    "project_id": "demoo-e4619",
+    "storage_bucket": "demoo-e4619.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:538030075261:android:b1e098c53bed754a747014",
+        "android_client_info": {
+          "package_name": "com.example.chatapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDB_L4RWCpgayNkQFQc6sAhoqARdfebip0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
